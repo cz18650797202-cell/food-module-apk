@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#176b5b" />
+  <meta name="description" content="个人饮食与模块化备餐，本地离线 PWA" />
+  <link rel="manifest" href="manifest.webmanifest" />
+  <link rel="icon" href="icon.svg" />
+  <link rel="stylesheet" href="styles.css" />
+  <title>食物模块</title>
+</head>
+<body>
+  <header class="topbar"><div><div class="eyebrow">LOCAL · OFFLINE</div><h1>食物模块</h1></div><button id="installBtn" class="ghost hidden">安装到手机</button></header>
+  <main id="app" class="page"></main>
+  <nav class="tabbar" aria-label="主导航">
+    <button data-tab="today" class="active"><span>◷</span>今日</button>
+    <button data-tab="week"><span>▦</span>周计划</button>
+    <button data-tab="prep"><span>□</span>备餐</button>
+    <button data-tab="foods"><span>⌕</span>食物库</button>
+    <button data-tab="me"><span>◎</span>我的</button>
+  </nav>
+  <div id="toast" role="status" aria-live="polite"></div>
+  <script src="app.js"></script>
+</body>
+</html>
